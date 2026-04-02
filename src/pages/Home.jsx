@@ -1,6 +1,8 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import Logo from '../components/Logo'
+import logoImg from '../assets/logo.png'
+
 import SectionHeader from '../components/SectionHeader'
 import ProductCard from '../components/ProductCard'
 import { PHONES, ACCESSORIES, SERVICES, PACKS, TESTIMONIALS, STATS, waLink, COLOR_MAP } from '../data'
@@ -51,7 +53,9 @@ export default function Home() {
           </div>
 
           <div className="mb-6" style={{ animation: 'fadeUp 0.6s 0.1s cubic-bezier(0.16,1,0.3,1) both' }}>
-            <Logo size="xl" showText={true} />
+            {/* <Logo size="xl" showText={true} /> */}
+            <Logo size="xl" imgSrc={logoImg} showText={false} />
+            
           </div>
 
           <p className="font-body italic text-lg md:text-xl text-gray-500 dark:text-gray-400 mb-10" style={{ animation: 'fadeUp 0.6s 0.3s cubic-bezier(0.16,1,0.3,1) both' }}>

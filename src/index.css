@@ -3,6 +3,8 @@
 @tailwind components;
 @tailwind utilities;
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @layer base {
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }

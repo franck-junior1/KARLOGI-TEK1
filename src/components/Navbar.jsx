@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { Menu, X, Sun, Moon } from 'lucide-react'
 import Logo from './Logo'
 import { waLink } from '../data'
+import logoImg from '../assets/logo.png'
 
 const NAV_LINKS = [
   { to: '/', label: 'Accueil' },
@@ -63,7 +64,9 @@ export default function Navbar({ dark, setDark }) {
 
           {/* Logo */}
           <Link to="/" className="flex items-center">
-            <Logo size="sm" showText={true} />
+            {/* <Logo size="sm" showText={true} /> */}
+            <Logo size="lg" imgSrc={logoImg} showText={false} />
+
           </Link>
 
           {/* Desktop nav */}
